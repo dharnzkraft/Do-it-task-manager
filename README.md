@@ -1,10 +1,24 @@
 # do_it_fixed_fixed
 
-A new Flutter project.
+A Flutter project management app that uses localstorage for data storageand uses bloc pattern for state management, included is an AI API (like OpenRouter, OpenAI, or Gemini) to generate task suggestions from natural language prompts. 
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
+
+- Users can create account and also login 
+- Users can create projects and also create tasks under each project with edit feature and can also be deleted.
+- Manages loading, success, and error states
+
+
+## 🛠 Setup Instructions
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/dharnzkraft/Do-it-task-manager.git
+cd Do-it-fixed
+
 
 A few resources to get you started if this is your first Flutter project:
 
