@@ -17,7 +17,7 @@ A Flutter project management app that uses localstorage for data storageand uses
 
 ```bash
 git clone https://github.com/dharnzkraft/Do-it-task-manager.git
-cd Do-it-fixed
+cd Do-it-task-manager
 
 
 A few resources to get you started if this is your first Flutter project:

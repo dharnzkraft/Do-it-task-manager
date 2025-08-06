@@ -20,7 +20,6 @@ class _AIAssistantScreenState extends State<AIAssistantScreen> {
   List<String> _tasks = [];
   List<String> _selectedTasks = [];
 
-  // Simulated list of projects
   final List<String> _projects = ['Work Project', 'Personal Goals'];
   String? _selectedProject;
   final String? _apiKey = dotenv.env['OPENAI_API_KEY'];
@@ -34,7 +33,6 @@ class _AIAssistantScreenState extends State<AIAssistantScreen> {
     });
 
     try {
-      // === Replace this with actual OpenRouter or Gemini ===
       final response = await http.post(
         Uri.parse('https://openrouter.ai/api/v1/chat/completions'),
         headers: {
@@ -72,7 +70,6 @@ class _AIAssistantScreenState extends State<AIAssistantScreen> {
   }
 
   List<String> _parseTasks(String rawText) {
-    // Simple bullet/number parsing. Adjust for better formats.
     final lines = rawText
         .split('\n')
         .where((line) => line.trim().isNotEmpty)
@@ -86,7 +83,6 @@ class _AIAssistantScreenState extends State<AIAssistantScreen> {
   void _importSelectedTasks() {
     if (_selectedProject == null || _selectedTasks.isEmpty) return;
 
-    // Save to local storage or DB (not implemented here)
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
         content: Text(
